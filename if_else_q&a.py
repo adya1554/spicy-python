@@ -27,11 +27,11 @@ else:
 age = int(input("Enter your Age :"))
 if age >= 18:
     print("Adult")
-else:"
+else:
     print("Minor")
 
 # Greater Number
-num1 = int(input("Enter num1 :")
+num1 = int(input("Enter num1 :"))
 
 # Check Zero
 number = int(input("Enter any Number :"))

@@ -117,10 +117,10 @@
 # for i in range(10):
 #     print("*"*i)
 
-# Q19. Find the factorial of a number.
-print("The factorial of a number.")
-n = 5
-fact = 1
-for i in range(1,n+1):
-    fact = fact * i
-print("factorial of",n,"is",fact)
+# # Q19. Find the factorial of a number.
+# print("The factorial of a number.")
+# n = 5
+# fact = 1
+# for i in range(1,n+1):
+#     fact = fact * i
+# print("factorial of",n,"is",fact)

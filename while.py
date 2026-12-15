@@ -174,3 +174,52 @@
 # print("total odd Numbers : ",odd)
 
 
+# # Number guessing game: the secret number is 7. Keep asking the user to guess. 
+# # Print "Too high" or "Too low", and when correct, 
+# # print the number of attempts.
+
+# secret = 7
+# attempt = 0
+# while True:
+#     num = int(input("Guess an secret Number: "))
+#     attempt += 1
+#     if num == secret:
+#         print(f"Damn right! You got it in {attempt} attempts.")
+#         break
+#     elif num > 7:
+#         print("Too High")
+#     elif num < 7:
+#         print("Too Small")
+
+
+# num = 1212
+# num1 = num
+# rev = 0
+# num1 = num
+# while num > 0:
+#     rev = rev * 10 + num % 10
+#     num //= 10
+
+# if num1 == rev:
+#     print("number is Palandrome")
+# else:
+#     print("Number is Not Palendrome")
+
+# Prime check: check whether a number is prime using a while loop.
+num = 28
+
+if num < 2:
+    print("Number is not Prime")
+else:
+    i = 2
+    is_prime = True
+    while i < num:
+        if num % i == 0:
+            is_prime = False
+            break
+        i += 1
+    if is_prime:
+        print(num,"is prime")
+
+    else:
+        print(num,"is not prime")

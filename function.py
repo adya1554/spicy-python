@@ -127,10 +127,58 @@ print(x)
 # 15.Write a function that returns two values (sum and average of a list). How do you receive both?
 def sum_avarage(a, b):
     return a + b,( a + b)/ 2
+    print("hello")
 su,av = sum_avarage(10,20)
 print(f"sum of numbers {su}")
 print(f"average of numbers {av}")  
 
 
+# 16.What happens to the code written after a return line inside a function?
+# # code not run or cant read by compiler
 
-    
+# 17.Write greet(name="Guest"). Call it with and without a name.
+def greet(name="guest"):
+    return f"Hello, {name}"
+print(greet())
+
+# 22. Call show_info(name, age, city) using keyword arguments in a different order than defined.
+def show_info(name, city, age):
+    return f"{name} is {age} old. he was living in {city}"
+print(show_info(city="Bangalore", age=23,name='Aditya')) 
+
+
+# 23.Write book_ticket(name, seats=1, city="Bengaluru"). Call it changing only the city.
+def book_ticket(name, seats=1,city="Bangaluru"):
+    return f"Booking Succesful \n {name}:{seats},\n Destination:{city}"
+print(book_ticket(name="Adya",city="Mumbai"))
+
+# 24.Which of these calls is invalid, and why?
+# show_info("Asha", city="Mysuru", 25) = not run becouse keyword not follows sequence
+# show_info("Asha", 25, city="Mysuru")   # this will run cous it follows sequence
+
+# 25.Write a function that accepts *args and returns the sum of all numbers passed in.
+def sums(*args):
+    return sum(args)
+print(sums(1,2,3,4,5,6,7,8))
+
+# # 26.Write a function that accepts **kwargs and prints each key and value.
+def printer(**kwargs):
+    for key, value in kwargs.items():
+        print(f"{key} : {value}")
+printer(name="aditya", role="gogo role", cloud= "dog cloud")
+
+def print_kwargs(**kwargs):
+    for key, value in kwargs.items():
+        print(f"{key}: {value}")
+
+# Example usage:
+print_kwargs(name="Alice", role="DevOps Engineer", cloud="AWS")
+
+
+count = 0
+
+def increase():
+    count = count + 1
+
+increase()
+print(count)

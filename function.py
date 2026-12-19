@@ -87,3 +87,50 @@ def multiply(a,b):
     return a*b
 mul = multiply(12,23)
 print(f"multiflication of 2 given Numbers is :{mul}")
+
+# 11.Write is_even(n) that returns True or False.
+def is_even(n):
+    if n % 2 == 0:
+        return True
+
+print(is_even(2))
+
+# 12.Write largest(a, b, c) that returns the biggest of three numbers without using max().
+def largest(a, b, c):
+    if a > b and a > c:
+        return a
+    elif b > a and b > c:
+        return b
+    else: 
+        return c
+
+print(f"largerst of given number is {largest(1,2,3)}")
+
+# 12.Write count_vowels(text) that returns how many vowels are in the text.
+
+def count_vowels(text):
+    count = 0
+    for i in text:
+        if i.lower() in "aeiou":
+            count += 1
+    return count
+vowels = count_vowels("hello i am Aditya and i am learning Python from scratch and indepth")
+print(f"total vowels in given text  {vowels}")
+
+
+def hello():
+    print("Hi")
+
+x = hello()
+print(x)
+
+# 15.Write a function that returns two values (sum and average of a list). How do you receive both?
+def sum_avarage(a, b):
+    return a + b,( a + b)/ 2
+su,av = sum_avarage(10,20)
+print(f"sum of numbers {su}")
+print(f"average of numbers {av}")  
+
+
+
+    

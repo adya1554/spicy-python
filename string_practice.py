@@ -89,3 +89,28 @@ print(ccity)
 # 12.Given ["Asha,45000", "Ravi,52000", "Meena,38000"], build a dictionary like {"Asha": 45000, ...}.
 emp = ["Asha,45000", "Ravi,52000", "Meena,38000"]
 result = {}
+for i in emp:
+    name,salary = i.split(",")
+    result[name] = int(salary)
+print(result)
+# 13.From "101,Asha,Bengaluru,45000", print the name and the salary as a number.
+details = "101,Asha,Bengaluru,45000"
+feilds  = details.split(',')
+id,name,city,sal = feilds
+print(name,int(sal))
+
+# 14.From the log line "2026-12-21 10:15:30 ERROR Disk full", print only the log level and the date.
+errors = "2026-12-21 10:15:30 ERROR Disk full"
+different = errors.split(' ')
+date,time,log_lavel,disk,full= different
+print(f"log level '{log_lavel}',and date of the error '{date}'")
+
+# 15.Turn ["id", "name", "city"] into the string "id,name,city".
+list1 = ["id", "name", "city"]
+str1 = ' '.join(list1)
+print(str1)
+
+# 16.Turn ["2026", "12", "21"] into "2026-12-21".
+turn = ["2026", "12", "21"]
+turntostr = ' '.join(turn)
+print(turntostr)

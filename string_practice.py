@@ -53,7 +53,39 @@ flat_no,name,city,pin = f[::]
 print(name,city)
 
 # 8.From a list of filenames, keep only those ending with .json.
-filenames = ['hello.py','string.py','index.html','home.json','game.json']
+files = ["users.json", "sales.csv", "orders.json", "notes.txt", "config.json"]
 json = []
-for i in filenames:
-    json = filenames.endswith(".json")
+for i in files:
+    if i.endswith(".json"):
+        json.append(i)
+print(f"file name with json extenction: {json}")
+
+
+# 9.From "2026-12-21 10:15:30 ERROR Disk full", print only the log level.
+error = "2026-12-21 10:15:30 ERROR Disk full"
+details = error.split(" ")
+date,time,e,f,g = details
+print(e,f,g)
+
+# 10.Check whether an email has both @ and ..
+email = "adya1554@gmailcom"
+if '@' in email and "." in email:
+    print("both avalable")
+else:
+    print("Invalid")
+
+# 11.Count how many times each city appears in a list of cities.
+citys = ['kohlapur', 'belguim','chikkodi','nippani','hubbali','nippani','kohlapur',]
+ccity = {}
+for i in citys:
+    
+    if i in ccity:
+        ccity[i] +=1
+    else:
+        ccity[i] = 1
+print(ccity)
+
+
+# 12.Given ["Asha,45000", "Ravi,52000", "Meena,38000"], build a dictionary like {"Asha": 45000, ...}.
+emp = ["Asha,45000", "Ravi,52000", "Meena,38000"]
+result = {}

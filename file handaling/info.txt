@@ -1,0 +1,46 @@
+File Handling in Python
+
+File handling allows a program to create, read, update, and delete files.
+
+Basic modes:
+- "r" : Read an existing file
+- "w" : Write to a file (creates or overwrites it)
+- "a" : Append data to a file
+- "x" : Create a new file
+- "rb" / "wb" : Read or write binary files
+
+Example:
+
+file = open("example.txt", "w")
+file.write("Hello, Python!")
+file.close()
+
+Recommended method using context manager:
+
+with open("example.txt", "r") as file:
+    content = file.read()
+    print(content)
+
+Useful methods:
+- read()       : Reads the entire file
+- readline()   : Reads one line
+- readlines()  : Returns a list of lines
+- write(text)  : Writes text to the file
+- seek(position): Moves to a file position
+- tell()       : Returns the current position
+
+
+this is written from anather file using append method
+this is written from anather file using append method
+this is written from anather file using append method
+this is written from anather file using append method
+this is written from anather file using append method
+this is written from anather file using append method
+this is written from anather file using append method
+this is written from anather file using append method
+this is written from anather file using append method
+this is written from anather file using append method
+this is written from anather file using append method
+this is written from anather file using append method
+this is written from anather file using append method
+this is written from anather file using append method

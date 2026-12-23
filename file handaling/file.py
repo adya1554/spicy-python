@@ -104,11 +104,85 @@
 # with open('notes.txt','r') as r:
 #     print(r.read())
 
-# 09.Write a function log(message) that appends a message to app.log.
-def log(message):
-    with open("zero_error.txt", "a") as f:
-        f.write(f"{message}\n")
+# # 09.Write a function log(message) that appends a message to app.log.
+# def log(message):
+#     with open("app.log", "a") as f:
+#         f.write(f"{message}\n")
 
-log("App started")
-log("User logged in")
-log("user logout")
+# log("App started")
+# log("User logged in")
+# log("user logout")
+
+# # 10.Run log() three times. What does the file look like?
+# log("app is crashing")
+# log("database not responding")
+# log("Everuthing Wiped Out")
+# print("hii")
+
+# # 11.Open missing.txt inside try/except and print a friendly message if the file doesn't exist.
+# try:
+#     with open("missing.txt", 'r') as missing:
+#         missing.read()
+# except FileNotFoundError:
+#     print("you are reading file which not even exist")
+
+# # 12.Write a function that reads a file and returns its lines, or an empty list if the file is missing.
+# def file(name):
+#     try:
+#         with open(name) as f:
+#             return f.read().splitlines()
+#     except FileNotFoundError:
+#         return []
+
+# print(file("info.txt"))
+
+# # 13.Create students.csv with the header id,name,marks and 3 rows.
+# import csv
+
+# with open("students.csv", "w", newline="") as stud:
+#     writer = csv.writer(stud)
+#     writer.writerow(["id", "name", "marks"])
+#     writer.writerows([
+#         [1, "Asha", 85],
+#         [2, "Ravi", 72],
+#         [3, "Meena", 91],
+#     ])
+
+# 14.Read it back line by line and split each row into fields.
+# with open("students.csv", "r") as f:
+#     for line in f:
+#         fields = line.rstrip("\n").split(",")
+#         print(fields)
+
+# # 15.Print the name of every student whose marks are above 60.
+# import csv
+
+# with open("students.csv", "r", newline="") as f:
+#     for row in csv.DictReader(f):
+#         if int(row["marks"]) > 60:
+#             print(row["name"])
+
+# with open("students.csv", 'r') as st:
+#     for i in csv.DictReader(st):
+#         if int(i["marks"]) > 65:
+#             print(i["name"])
+
+
+import csv
+with open("emp.csv", 'w', newline='') as f:
+    w = csv.writer(f)
+    w.writerow(['id','name','salary'])
+with open("emp.csv", "a", newline='') as f:
+    w = csv.writer(f)
+    w.writerows([
+        ['1','Rahul',25000],
+        ['2','Amit',40000],
+        ['3','Priya',35000],
+        ['4','Aditya',50000],
+        ['5','Ravi',20000],
+    ])
+
+with open("emp.csv", 'r') as r:
+    for i in csv.DictReader(r):
+        if int(i['salary']) > 20000:
+            print(i['name'])

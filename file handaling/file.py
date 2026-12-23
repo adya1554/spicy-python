@@ -188,11 +188,27 @@
 #             print(i['name'])
 
 
-# Calculate the average marks from the file.
+# 16.Calculate the average marks from the file.
 import csv
 with open("students.csv", 'r') as f:
     avarage = []
     for i in csv.DictReader(f):
         avarage.append(int(i["marks"]))
     print(f"avarage marks of students: {sum(avarage)/len(avarage)}")
-    
+
+# # 17.Read students.csv into a DataFrame using pd.read_csv() and print it.
+# import pandas as pd
+
+# df = pd.read_csv("students.csv")
+# print(df)
+
+# print(df.shape)   
+# print(df[df["marks"] > 60])
+
+with open("notes.txt", "a", newline="") as f:
+    f.write("hello ")
+    f.write("world  ")
+
+with open("notes.txt", "a", newline="") as f:
+    f.write("HOLE HOLE")
+    f.write(" Pole Pole  ")

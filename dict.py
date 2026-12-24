@@ -34,5 +34,5 @@
 # # accesing both key and values with for loop
 # for k, v in student.items():
 #     print(f"{k} : {v}")
-str  = 1010
+str  = 101010
 print(str)

@@ -90,7 +90,7 @@
 # Exception is the parent of almost all common errors, and as e stores the error in the variable e.
 try:
     n1 = 10
-    n2 = '
+    n2 = ';'
     print(n1/n2)
 except (ZeroDivisionError,TypeError,ValueError) as e:
     print(f"Error: {e}")

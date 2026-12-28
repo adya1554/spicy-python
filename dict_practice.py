@@ -17,4 +17,4 @@ for i in orders:
     if i["amount"] is None:
         i["amount"] = 0
     else:
-        print(i[])
+        print(i[ ])

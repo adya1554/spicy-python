@@ -68,3 +68,5 @@ for i in set(orders):
 # print("all approvals")
 # print(valid)
 
+customer = {('Asha',"Bengaluru"): 2500, ('Sara','Mysuru'): 4100}
+print(customer)

@@ -37,12 +37,25 @@ L1 = [1,2,2,2,2,2,3,3,4,4,3,2,5]
 #         temp = v
 #         final = k
 # print(f"most repetative elements is : {final} - '{d[2]}' times")
-L1 = [1,2,2,2,2,2,3,3,4,4,3,2,5] 
-high = 0
-maxx = None
-for i in L1:
-    c = L1.count(i)
-    if c > high:
-        high = c
-        maxx = i
-print(f"most repetative element : {maxx}")
+# L1 = [1,2,2,2,2,2,3,3,4,4,3,2,5] 
+# high = 0
+# maxx = None
+# for i in L1:
+#     c = L1.count(i)
+#     if c > high:
+#         high = c
+#         maxx = i
+# print(f"most repetative element : {maxx}")
+
+a = "silent"
+b = 'listence'
+anna = None
+for i in a :
+    if i in b:
+       anna = True 
+    else:
+        anna = False
+if anna ==  True :
+    print("Annagram")
+else:
+    print("not annagram")

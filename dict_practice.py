@@ -47,15 +47,15 @@ L1 = [1,2,2,2,2,2,3,3,4,4,3,2,5]
 #         maxx = i
 # print(f"most repetative element : {maxx}")
 
-a = "silent"
-b = 'listence'
-anna = None
-for i in a :
-    if i in b:
-       anna = True 
-    else:
-        anna = False
-if anna ==  True :
-    print("Annagram")
-else:
-    print("not annagram")
+# a = "silent"
+# b = 'listence'
+# anna = None
+# for i in a :
+#     if i in b:
+#        anna = True 
+#     else:
+#         anna = False
+# if anna ==  True :
+#     print("Annagram")
+# else:
+#     print("not annagram")

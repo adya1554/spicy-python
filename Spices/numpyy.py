@@ -1,4 +1,4 @@
-import numpy as np
+import numpyy as np
 
 # Create a NumPy array
 numbers = np.array([10, 20, 30, 40, 50])

@@ -1,4 +1,4 @@
-import numpy as np
+import numpyy as np
 
 # Create a NumPy array of student marks
 marks = np.array([85, 90, 78, 92, 88, 76, 95])
